@@ -1,0 +1,8 @@
+lasio
+numpy
+pandas
+matplotlib
+scipy
+opencv-python
+reportlab
+openpyxl
